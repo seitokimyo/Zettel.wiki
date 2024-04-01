@@ -1,16 +1,16 @@
 Raccolta completa di appunti
 
-#Raccoglitori#
-##Wiki##
+# Raccoglitori #
+## Wiki ##
 Il raccoglitore privilegiato è il wiki formattato in markdown.
-##Gdrive##
+## Gdrive ##
 Gdrive serve come repository di files
-##Notion##
+## Notion ##
 Per una serie di appunti può essere più efficace notion
 
 
-#Metodi#
+# Metodi #
 Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
 
-#Fonti esterne#
+# Fonti esterne #
 I link sono diretti anche a fonti esterne quando queste siano piu
