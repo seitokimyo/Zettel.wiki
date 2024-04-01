@@ -11,7 +11,7 @@ Per una serie di appunti può essere più efficace notion
 
 # Metodi #
 Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
-> [!note]
+> [!nota]
 > evergreen a sua volta è l'elemento base del sistema secondbrain
 
 # Fonti esterne #
