@@ -13,4 +13,4 @@ Per una serie di appunti può essere più efficace notion
 Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
 
 # Fonti esterne #
-I link sono diretti anche a fonti esterne quando queste siano piu
+I link sono diretti anche a fonti esterne quando queste siano piu semplici da implementare (metodo kiss)
