@@ -1,4 +1,4 @@
-Raccolta completa di appunti
+Struttura di questa raccolta di appunti
 
 # Strumenti #
 ## Wiki ##
