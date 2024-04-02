@@ -3,4 +3,4 @@
 [Andy Notes](https://notes.andymatuschak.org/About_these_notes)
 
 # Tag #
-[[Metodi per prendere appunti]]
+[[Tag:Metodi per prendere appunti]]
