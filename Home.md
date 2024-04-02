@@ -10,7 +10,7 @@ Quando i file devono essere condivisi si può prendere in considerazione anche u
 ## Notion ##
 Per una serie di appunti può essere più efficace notion
 ## Sito statico ##
-Con Jekyll è possibile creare siti statici, può essere un'ulteriore possibilità per condividere gli appunti.
+Con Jekyll è possibile creare siti statici (:) nota a piè di pagina, può essere un'ulteriore possibilità per condividere gli appunti.
 ## Fonti esterne ##
 I link sono diretti anche a fonti esterne quando queste siano piu semplici da implementare (metodo kiss)
 
