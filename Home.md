@@ -49,4 +49,4 @@ Link e tag servono per collegare diversi appunti: i tag individuano argomenti e 
 
 
 # Tag #
-[[metodi per prendere appunti]]
+[[Tag:metodi per prendere appunti]]
