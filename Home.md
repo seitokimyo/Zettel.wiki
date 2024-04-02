@@ -14,3 +14,10 @@ I link sono diretti anche a fonti esterne quando queste siano piu semplici da im
 Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
 > [!note]
 > evergreen a sua volta è l'elemento base del sistema secondbrain
+
+# Connessione tra appunti #
+Per organizzare gli appunti e dare un 
+## Nodi ##
+Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili
+## Link e tag ##
+Link e tag servono per collegare diversi appunt: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti
