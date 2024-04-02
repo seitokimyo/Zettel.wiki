@@ -11,6 +11,8 @@ Quando i file devono essere condivisi si può prendere in considerazione anche u
 Per una serie di appunti può essere più efficace notion
 ## Sito statico ##
 Con Jekyll è possibile creare siti statici [^1] nota a piè di pagina, può essere un'ulteriore possibilità per condividere gli appunti.
+[^1]: Link
+
 ## Fonti esterne ##
 I link sono diretti anche a fonti esterne quando queste siano piu semplici da implementare (metodo kiss)
 
@@ -36,7 +38,7 @@ Link e tag servono per collegare diversi appunti: i tag individuano argomenti e 
 
 ***
 # Note #
-[^1]: Link
+
 
 # Tag #
 [[metodi per prendere appunti]]
