@@ -36,6 +36,9 @@ Link e tag servono per collegare diversi appunti: i tag individuano argomenti e 
 > [!Warning]
 > Link e tag sono un elemento organizzativo ma devono essere oggetto di revisione periodica perché non diventino invece un fattore di entropia
 
+Here's a short footnote,[^1] and here's a longer one.[^longnote]
+
+[^1]: This is a short footnote.
 ***
 # Note #
 
