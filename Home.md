@@ -31,7 +31,9 @@ Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, 
 I nodi possono essere denominati in vario modo: tracce, temi ecc... In generale raccolgono diversi
 > [!important]
 > è essenziale avere un metaraccoglitore che organizzi i nodi e le sue diverse modalità
+
 I Nodi organizzano anche i collegamenti con risorse esterne, come per esempio interi subwiki.
+
 > [!Tip]
 > Potrebbe essere utile periodicamente rappresentare i nodi con una mappa
 ## Link e tag ##
