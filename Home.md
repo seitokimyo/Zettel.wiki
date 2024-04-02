@@ -1,6 +1,6 @@
 Raccolta completa di appunti
 
-# Raccoglitori #
+# Strumenti #
 ## Wiki ##
 Il raccoglitore privilegiato è il wiki formattato in markdown.
 ## Gdrive ##
@@ -16,7 +16,7 @@ Il metodo di raccolta è ispirato a evergreen e zettelkasten.
 > evergreen a sua volta è l'elemento base del sistema secondbrain
 
 # Connessione tra appunti #
-Per organizzare gli appunti e dare un 
+Per organizzare gli appunti, facilitarne la consultazione e dare modo di creare e far emergere connessioni tra gli appunti
 ## Nodi ##
 Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili.
 I nodi possono essere denominati in vario modo: tracce, temi ecc... In generale raccolgono diversi
@@ -26,4 +26,8 @@ I nodi possono essere denominati in vario modo: tracce, temi ecc... In generale 
 Link e tag servono per collegare diversi appunti: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti
 > [!Warning]
 > Link e tag sono un elemento organizzativo ma devono essere oggetto di revisione periodica perché non diventino invece un fattore di entropia
+
+***
+
+# Tag #
 
