@@ -21,5 +21,5 @@ Per organizzare gli appunti e dare un
 Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili
 ## Link e tag ##
 Link e tag servono per collegare diversi appunti: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti
-> [!Alert]
+> [!Warning]
 > Link e tag sono un elemento organizzativo ma devono essere oggetto di revisione periodica perché non diventino invece un fattore di entropia
