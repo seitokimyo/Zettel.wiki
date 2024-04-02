@@ -5,10 +5,17 @@ Struttura di questa raccolta di appunti
 Il raccoglitore privilegiato è il wiki formattato in markdown.
 ## Gdrive ##
 Gdrive serve come repository di files
+## GDocument ##
+Quando i file devono essere condivisi si può prendere in considerazione anche un semplice GDocument
 ## Notion ##
 Per una serie di appunti può essere più efficace notion
+## Sito statico ##
+Con Jekyll è possibile creare siti statici, può essere un'ulteriore possibilità per condividere gli appunti.
 ## Fonti esterne ##
 I link sono diretti anche a fonti esterne quando queste siano piu semplici da implementare (metodo kiss)
+
+# Formattazione #
+La modalità privilegiata è Markdown, in particolare per il wiki ed 
 
 # Metodi #
 Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
