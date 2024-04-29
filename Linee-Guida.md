@@ -35,10 +35,10 @@ Il workflow comprende cinque fasi: catturare, elaborare, rivedere, produrre e ri
 graph LR
 A{Cattura} 
     A -->|Rilevante| B(Elaborazione)
-    A -->|Non rilevante| C[Eliminazione]
+    A -->|Non rilevante| D[Eliminazione]
     B --> C{Revisione}
-    C -->|Rilevante| D[Produzione]
-    C -->|Non rilevante| E[Archiviazione]
+    C -->|Rilevante| E[Produzione]
+    C -->|Non rilevante| F[Archiviazione]
 ```
 ## Strumenti
 ### Cattura
