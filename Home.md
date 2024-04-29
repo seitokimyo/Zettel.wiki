@@ -62,9 +62,12 @@ Sulla base delle cinque fasi si può elaborare graficamente il workflow con i di
 
 ### Connessione tra appunti ###
 Per organizzare gli appunti, facilitarne la consultazione e dare modo di creare e far emergere connessioni tra gli appunti
+
 **Nodi** Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili.
 I nodi possono essere denominati in vario modo: tracce, temi ecc... In generale raccolgono diversi
+
 **Indice generale** Come deve essere strutturato? Può essere una pagina statica? Dove deve essere tenuto? 
+
 **Link e tag** Link e tag servono per collegare diversi appunti: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti
 
 > [!Warning]
