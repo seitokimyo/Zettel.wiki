@@ -57,26 +57,19 @@ Il workflow comprende cinque fasi: catturare, elaborare, rivedere, produrre e ri
 * **Fatture, bollette** può essere utile prendere un appunto su un foglio google, in ordine di arrivo per tenere nota di scadenze e pagamenti
 * **Dati bancari** si tratta più di un back up locale, che può valere la pena fare su Gdrive
 
-### Indice generale
-Come deve essere strutturato? Può essere una pagina statica? Dove deve essere tenuto? 
-
 ### Rappresentazione grafica 
 Sulla base delle cinque fasi si può elaborare graficamente il workflow con i diversi esiti e passaggi.
 
-## Note
-[^1] questa parte la sto mutuando dal sito https://www.emilyhokett.blog/whats-your-core-note-taking-system/
-
-
-# Metodi #
-Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
-> [!note]
-> evergreen a sua volta è l'elemento base del sistema secondbrain
-
-# Connessione tra appunti #
+### Connessione tra appunti ###
 Per organizzare gli appunti, facilitarne la consultazione e dare modo di creare e far emergere connessioni tra gli appunti
-## Nodi ##
-Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili.
+**Nodi** Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili.
 I nodi possono essere denominati in vario modo: tracce, temi ecc... In generale raccolgono diversi
+**Indice generale** Come deve essere strutturato? Può essere una pagina statica? Dove deve essere tenuto? 
+**Link e tag** Link e tag servono per collegare diversi appunti: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti
+
+> [!Warning]
+> Link e tag sono un elemento organizzativo ma devono essere oggetto di revisione periodica perché non diventino invece un fattore di entropia
+
 > [!important]
 > è essenziale avere un metaraccoglitore che organizzi i nodi e le sue diverse modalità
 
@@ -84,17 +77,22 @@ I Nodi organizzano anche i collegamenti con risorse esterne, come per esempio in
 
 > [!Tip]
 > Potrebbe essere utile periodicamente rappresentare i nodi con una mappa
-## Link e tag ##
-Link e tag servono per collegare diversi appunti: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti
-> [!Warning]
-> Link e tag sono un elemento organizzativo ma devono essere oggetto di revisione periodica perché non diventino invece un fattore di entropia
+
+
+
+# Metodi #
+Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
+> [!note]
+> evergreen a sua volta è l'elemento base del sistema secondbrain
+
+
 
 
 
 
 ***
 # Note #
-
+[^1] questa parte la sto mutuando dal sito https://www.emilyhokett.blog/whats-your-core-note-taking-system/
 
 # Tag #
 [[Tag:metodi per prendere appunti]]
