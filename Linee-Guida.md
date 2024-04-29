@@ -78,10 +78,10 @@ A{Cattura}
 ### Connessione tra appunti ###
 Per organizzare gli appunti, facilitarne la consultazione e dare modo di creare e far emergere connessioni tra gli appunti
 
-**Indice generale** Per le pagine pubbliche, questa funzione viene svolta dalla home del sito statico
-**Nodi** Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili.
+* **Indice generale** Per le pagine pubbliche, questa funzione viene svolta dalla home del sito statico
+* **Nodi** Sono pagine tematiche che fungono da raccoglitore e snodi di diverse tematiche, possono emergere da appunti con tag simili.
 I nodi possono essere denominati in vario modo: tracce, temi ecc... Attualmente la soluzione individuata è il wiki.
-**Link e tag** Link e tag servono per collegare diversi appunti: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti. Si sta individuando la scelta tecnica migliore per questo aspetto.
+* **Link e tag** Link e tag servono per collegare diversi appunti: i tag individuano argomenti e ne fanno emergere di nuovi. I Link collegano tra di loro o ai nodi i diversi appunti. Si sta individuando la scelta tecnica migliore per questo aspetto.
 
 > [!Warning]
 > Link e tag sono un elemento organizzativo ma devono essere oggetto di revisione periodica perché non diventino invece un fattore di entropi
