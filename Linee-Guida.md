@@ -44,7 +44,10 @@ A{Cattura}
 ### Cattura
 * **Note**: sul supporto digitale il modo più veloce ed efficace per prendere una nota è spesso un file txt
 * **Foto**: molto spesso una foto è il miglior metodo di raccolta
-* **scritta**: da rielaborare
+* **scritta**: qualsiasi appunto scritto su supporto fisico (taccuino, agenda, post it)
+### Elaborazione
+In questa fase avviene una prima selezione degli appunti: quelli non rilevanti vengono eliminati, quelli rilevanti rielaborati perché possano entrare nel sistema.
+In particolare il formato utilizzato per il sistema è il [[markdown]].
 
 
 
