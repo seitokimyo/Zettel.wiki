@@ -1,7 +1,10 @@
 # LINEE GUIDA ZETTELKASTEN
 
 ## Obiettivo
-Queste linee guida formulano il flusso di lavoro degli appunti in modo da facilitare la loro reperibilità e garantire una loro evoluzione o archiviazione.
+Queste linee guida formulano il flusso di lavoro degli appunti in modo da facilitare la loro reperibilità e garantire una loro evoluzione o archiviazione. Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
+> [!note]
+> evergreen a sua volta è l'elemento base del sistema secondbrain
+
 
 ## Tipi di appunti
 Gli appunti sono una qualsiasi unità elementare di conoscenza prodotta dall'autore. Può pertanto assumere molteplici forme. Per entrare nel zettelkasten è però necessario garantire una delle forme sotto riportate:
@@ -82,11 +85,6 @@ I Nodi organizzano anche i collegamenti con risorse esterne, come per esempio in
 > Potrebbe essere utile periodicamente rappresentare i nodi con una mappa
 
 
-
-# Metodi #
-Il metodo di raccolta è ispirato a evergreen e zettelkasten. 
-> [!note]
-> evergreen a sua volta è l'elemento base del sistema secondbrain
 
 
 
