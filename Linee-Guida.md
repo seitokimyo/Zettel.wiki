@@ -33,7 +33,9 @@ Il workflow comprende cinque fasi: catturare, elaborare, rivedere, produrre e ri
 
 ```mermaid
 graph LR
-A[Cattura] -->B(Elaborazione)
+A{Cattura} 
+ A -->|Rilevante| -->B(Elaborazione)
+    A -->|Non rilevante| C[Eliminazione]
     B --> C{Revisione}
     C -->|Rilevante| D[Produzione]
     C -->|Non rilevante| E[Archiviazione]
