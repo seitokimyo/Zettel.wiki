@@ -71,7 +71,7 @@ A[Cattura] -->B(Elaborazione)
 ### Documenti particolari
 * **Fatture, bollette** può essere utile prendere un appunto su un foglio google, in ordine di arrivo per tenere nota di scadenze e pagamenti
 * **Dati bancari** si tratta più di un back up locale, che può valere la pena fare su Gdrive
-**indirizzario** contenendo informazioni private deve essere inserito in un contenitore privato (notion o Gdrive), ma ancora meglio sarebbe inserirlo in formati compatibili con la gestione di email
+* **indirizzario** contenendo informazioni private deve essere inserito in un contenitore privato (notion o Gdrive), ma ancora meglio sarebbe inserirlo in formati compatibili con la gestione di email
 
 ### Rappresentazione grafica 
 Sulla base delle cinque fasi si può elaborare graficamente il workflow con i diversi esiti e passaggi.
