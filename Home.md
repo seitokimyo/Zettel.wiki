@@ -101,8 +101,8 @@ I Nodi organizzano anche i collegamenti con risorse esterne, come per esempio in
 
 ```mermaid
 graph LR
-A[Hard edge] -->B(Round edge)
-    B --> C{Decision}
-    C -->|One| D[Result one]
-    C -->|Two| E[Result two]
+A[Cattura] -->B(Elaborazione)
+    B --> C{Revisione}
+    C -->|One| D[Produzione]
+    C -->|Two| E[Nuova ricerca]
 ```
