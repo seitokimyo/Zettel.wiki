@@ -39,7 +39,9 @@ A[Cattura] -->B(Elaborazione)
     C -->|Non rilevante| E[Archiviazione]
 ```
 ## Strumenti
-**Note txt / MD**: sul supporto digitale il modo più veloce ed efficace per prendere una nota è spesso un file txt o, se possibile, in Markdown. Il passaggio da 
+**Note**: sul supporto digitale il modo più veloce ed efficace per prendere una nota è spesso un file txt
+**Appunti 
+
 
 ## Contenitori
 **Github** quando si tratta di file pubblici github è uno dei contenitori migliori. Github inoltre può contenere i file in diverse modalità:
@@ -66,6 +68,7 @@ A[Cattura] -->B(Elaborazione)
 ### Documenti particolari
 * **Fatture, bollette** può essere utile prendere un appunto su un foglio google, in ordine di arrivo per tenere nota di scadenze e pagamenti
 * **Dati bancari** si tratta più di un back up locale, che può valere la pena fare su Gdrive
+**indirizzario** contenendo informazioni private deve essere inserito in un contenitore privato (notion o Gdrive), ma ancora meglio sarebbe inserirlo in formati compatibili con la gestione di email
 
 ### Rappresentazione grafica 
 Sulla base delle cinque fasi si può elaborare graficamente il workflow con i diversi esiti e passaggi.
