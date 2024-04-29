@@ -31,6 +31,13 @@ Il workflow comprende cinque fasi: catturare, elaborare, rivedere, produrre e ri
 
 **Riflessione.** Quando riflettiamo, ci incoraggiamo ad essere attenti a ciò che altrimenti avremmo potuto perdere. Rifletto per essere consapevole di ciò che sto imparando dalla lettura del lavoro degli altri, dalla mia scrittura, dalle relazioni e da me stesso. La riflessione integra il processo di revisione. Oltre a ordinare le informazioni e riavvicinarmi ad esse, rifletto in modo più soggettivo e cerco di capire come mi sento riguardo alle note che ho preso.
 
+```mermaid
+graph LR
+A[Cattura] -->B(Elaborazione)
+    B --> C{Revisione}
+    C -->|Rilevante| D[Produzione]
+    C -->|Non rilevante| E[Archiviazione]
+```
 ## Strumenti
 **Note txt / MD**: sul supporto digitale il modo più veloce ed efficace per prendere una nota è spesso un file txt o, se possibile, in Markdown. Il passaggio da 
 
@@ -85,12 +92,6 @@ I Nodi organizzano anche i collegamenti con risorse esterne, come per esempio in
 > Potrebbe essere utile periodicamente rappresentare i nodi con una mappa
 
 
-
-
-
-
-
-
 ***
 # Note #
 [^1] questa parte la sto mutuando dal sito https://www.emilyhokett.blog/whats-your-core-note-taking-system/
@@ -99,10 +100,4 @@ I Nodi organizzano anche i collegamenti con risorse esterne, come per esempio in
 [[Tag:metodi per prendere appunti]]
 
 
-```mermaid
-graph LR
-A[Cattura] -->B(Elaborazione)
-    B --> C{Revisione: è rilevante?}
-    C -->|Sì| D[Produzione]
-    C -->|No| E[Archiviazione]
-```
+
