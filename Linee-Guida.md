@@ -39,8 +39,10 @@ A[Cattura] -->B(Elaborazione)
     C -->|Non rilevante| E[Archiviazione]
 ```
 ## Strumenti
+### Cattura
 **Note**: sul supporto digitale il modo più veloce ed efficace per prendere una nota è spesso un file txt
-**Appunti 
+**Foto**: molto spesso una foto è il miglior metodo di raccolta
+**scritta**: da rielaborare
 
 
 ## Contenitori
