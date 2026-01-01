@@ -4,5 +4,7 @@
 
 [Emily notes](https://www.emilyhokett.blog/)
 
+[Kupajo](https://kupajo.com/)
+
 # Tag #
 [[Tag:Metodi per prendere appunti]]
