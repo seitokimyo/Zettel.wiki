@@ -30,6 +30,17 @@ L’optionalità si applica alle **macro**. Le **micro** vanno automatizzate.
 2. Scegli la **prima opzione accettabile** / regola fissa / a caso
 3. **Chiudi il fascicolo mentale**
 
+```mermaid
+graph LR
+    M[Microdecisione] -->|Impatto < 30 giorni| A[Azione rapida o casuale]
+    M -->|Impatto > 30 giorni| B[Macrodecisione]
+    B --> C{Upside alto?}
+    C -->|Sì| D[Procedi]
+    C -->|No| E[Rimanda o cerca altre opzioni]
+    D --> F{Rami futuri}
+    F -->|>=3| G[Scelta valida]
+    F -->|<3| E
+
 > [!IMPORTANT] 
 Formula anti-rimpianto:  
 > "Questa decisione non era degna di rimpianto."
