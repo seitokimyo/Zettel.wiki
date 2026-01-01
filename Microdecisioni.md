@@ -40,6 +40,7 @@ graph LR
     D --> F{Rami futuri}
     F -->|>=3| G[Scelta valida]
     F -->|<3| E
+```
 
 > [!IMPORTANT] 
 Formula anti-rimpianto:  
